@@ -1,0 +1,22 @@
+{
+  "titulo": "SpaceX niega que Irán haya usado Starlink para atacar a tropas de EU y exige una retractación al Washington Post",
+  "seccion": "tecnologia",
+  "fecha": "2026-11-30T06:27",
+  "resumen": "El Washington Post publicó que un informe clasificado entregado al secretario de Defensa, Pete Hegseth, señala que Irán usó Starlink como canal alterno para dirigir drones de ataque. SpaceX calificó la nota de rotundamente falsa, dijo que no tiene evidencia propia ni del Pentágono de que eso ocurriera y pidió retractación y disculpa. El Pentágono afirmó no tener conocimiento de ese informe.",
+  "cuerpo": "",
+  "imagen_tema": "tech",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/"
+    },
+    {
+      "medio": "Al Jazeera",
+      "enlace": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}

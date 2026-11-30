@@ -1,6 +1,6 @@
 {
-  "fecha": "Domingo 29 de noviembre de 2026",
-  "actualizado": "18:35 h",
+  "fecha": "Lunes 30 de noviembre de 2026",
+  "actualizado": "06:50 h",
   "dato": {
     "cifra": "25.9%",
     "texto": "de las empresas del país fue víctima de algún delito en 2025; la cifra negra llegó a 91.8%.",
@@ -12,16 +12,16 @@
     {
       "nombre": "Dólar (cierre)",
       "valor": "$19.67",
-      "detalle": "Viernes 27, cierre de Banxico (19.6726): el peso gana 0.25% y corta siete sesiones de pérdidas; FIX en 19.6598",
+      "detalle": "Viernes 27, cierre de Banxico (19.6726); el lunes 30 abre en 19.72 en promedio (Infobae, con datos de Dow Jones), un peso 0.33% más débil",
       "tendencia": "baja",
       "nota": "2026-11-27-el-peso-corta-su-racha-de-perdidas-y-cierra-en-19-67-por-dolar-aunque"
     },
     {
       "nombre": "Petróleo Brent",
-      "valor": "95.44 USD",
-      "detalle": "Viernes 27: -1.2% (WTI -0.7% a 83.08 dólares), pero cerca de +3% en la semana; la OPEP+ se reúne el domingo 29",
-      "tendencia": "baja",
-      "nota": "2026-11-27-el-brent-cae-1-2-a-95-44-dolares-pero-suma-su-primera-alza-semanal-del"
+      "valor": "96.06 USD",
+      "detalle": "Lunes 30 por la mañana: +0.65% (WTI +0.9% a 83.84 dólares) después de que la OPEP+ aplazó a junio de 2027 la decisión sobre sus cuotas",
+      "tendencia": "sube",
+      "nota": "2026-11-30-la-opep-aplaza-hasta-el-6-de-junio-de-2027-la-decision-sobre-sus-cuota"
     },
     {
       "nombre": "Bolsa (S&P/BMV IPC)",
