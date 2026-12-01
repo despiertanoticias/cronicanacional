@@ -1,6 +1,6 @@
 {
-  "fecha": "Lunes 30 de noviembre de 2026",
-  "actualizado": "18:55 h",
+  "fecha": "Martes 1 de diciembre de 2026",
+  "actualizado": "06:50 h",
   "dato": {
     "cifra": "25.9%",
     "texto": "de las empresas del país fue víctima de algún delito en 2025; la cifra negra llegó a 91.8%.",
@@ -10,18 +10,18 @@
   },
   "indicadores": [
     {
-      "nombre": "Dólar (cierre)",
-      "valor": "$19.67",
-      "detalle": "Lunes 30: el peso cierra noviembre prácticamente sin cambios, con datos de Banxico citados por EFE",
-      "tendencia": "igual",
-      "nota": "2026-11-30-el-peso-termina-noviembre-estable-alrededor-de-19-67-por-dolar"
+      "nombre": "Dólar (apertura)",
+      "valor": "$19.59",
+      "detalle": "Martes 1: baja 0.51% frente al cierre previo de 19.69 (Dow Jones vía Infobae); FIX de Banxico en 19.7268",
+      "tendencia": "baja",
+      "nota": "2026-12-01-el-peso-abre-diciembre-con-avance-el-dolar-se-vende-en-19-59"
     },
     {
       "nombre": "Petróleo Brent",
-      "valor": "95.66 USD",
-      "detalle": "Lunes 30: +0.23% en el día, pero cae 13.22% en noviembre (empezó el mes en 110.23)",
+      "valor": "91.60 USD",
+      "detalle": "Martes 1 en la mañana, contrato de febrero: +1.3%; el WTI sube a 83.30",
       "tendencia": "sube",
-      "nota": "2026-11-30-el-brent-cierra-noviembre-en-95-66-dolares-con-una-caida-mensual-de-13"
+      "nota": "2026-12-01-el-brent-sube-1-3-a-91-60-dolares-iran-prohibe-cruzar-ormuz-a-26-remol"
     },
     {
       "nombre": "Bolsa (S&P/BMV IPC)",
