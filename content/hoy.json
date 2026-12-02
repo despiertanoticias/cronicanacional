@@ -1,6 +1,6 @@
 {
   "fecha": "Martes 1 de diciembre de 2026",
-  "actualizado": "06:50 h",
+  "actualizado": "18:45 h",
   "dato": {
     "cifra": "25.9%",
     "texto": "de las empresas del país fue víctima de algún delito en 2025; la cifra negra llegó a 91.8%.",
@@ -10,32 +10,32 @@
   },
   "indicadores": [
     {
-      "nombre": "Dólar (apertura)",
-      "valor": "$19.59",
-      "detalle": "Martes 1: baja 0.51% frente al cierre previo de 19.69 (Dow Jones vía Infobae); FIX de Banxico en 19.7268",
+      "nombre": "Dólar (cierre)",
+      "valor": "$19.65",
+      "detalle": "Martes 1: baja 0.23% frente a 19.69 del cierre previo (Dow Jones vía Infobae)",
       "tendencia": "baja",
-      "nota": "2026-12-01-el-peso-abre-diciembre-con-avance-el-dolar-se-vende-en-19-59"
+      "nota": "2026-12-01-el-peso-cierra-en-19-65-por-dolar-con-una-ganancia-de-0-23"
     },
     {
       "nombre": "Petróleo Brent",
-      "valor": "91.60 USD",
-      "detalle": "Martes 1 en la mañana, contrato de febrero: +1.3%; el WTI sube a 83.30",
+      "valor": "94.79 USD",
+      "detalle": "Martes 1, contrato de febrero: +4.81% por los incidentes con petroleros en Ormuz",
       "tendencia": "sube",
-      "nota": "2026-12-01-el-brent-sube-1-3-a-91-60-dolares-iran-prohibe-cruzar-ormuz-a-26-remol"
+      "nota": "2026-12-01-iran-dice-que-tres-petroleros-chocaron-con-minas-en-ormuz-el-brent-cie"
     },
     {
       "nombre": "Bolsa (S&P/BMV IPC)",
-      "valor": "+0.40%",
-      "detalle": "Lunes 30: 71,948 puntos; gana 3.11% en noviembre y 11.88% en el año",
-      "tendencia": "sube",
-      "nota": "2026-11-30-la-bolsa-mexicana-cierra-noviembre-con-alza-de-3-11-y-acumula-11-88-en"
+      "valor": "-0.41%",
+      "detalle": "Martes 1 (Investing.com); Peñoles, Coca-Cola Femsa y Banorte, las mayores bajas",
+      "tendencia": "baja",
+      "nota": "2026-12-01-la-bolsa-mexicana-arranca-diciembre-con-una-baja-de-0-41"
     },
     {
-      "nombre": "Desocupación (octubre)",
-      "valor": "3.0%",
-      "detalle": "INEGI, ENOE: 1.86 millones de desocupados, frente a 2.6% un año antes; informalidad en 55.7%",
+      "nombre": "Inversión pública (octubre)",
+      "valor": "+31.2%",
+      "detalle": "Hacienda: 87,737 millones de pesos, alza real anual; quinto mes al alza",
       "tendencia": "sube",
-      "nota": "2026-11-27-el-desempleo-sube-a-3-en-octubre-hay-1-86-millones-de-personas-desocup"
+      "nota": "2026-12-01-la-inversion-publica-sube-31-2-en-octubre-y-suma-cinco-meses-al-alza"
     }
   ]
 }
