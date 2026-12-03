@@ -1,0 +1,18 @@
+{
+  "titulo": "Amazon lanza Ergo, su primer modelo de IA de pesos abiertos, con 1.1 billones de parámetros",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-02T18:40",
+  "resumen": "Presentado en la conferencia re:Invent de Las Vegas, Ergo usa 55 mil millones de parámetros por token, tiene una ventana de un millón de tokens y está enfocado en agentes de programación. Su licencia permite uso comercial; en Bedrock cuesta 1 dólar por millón de tokens de entrada y 3 por millón de salida.",
+  "cuerpo": "",
+  "imagen_tema": "tech",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Token Times",
+      "enlace": "https://readtokentimes.com/es/nota/amazon-ergo-open-weight-model/"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}

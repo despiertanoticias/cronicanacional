@@ -1,6 +1,6 @@
 {
   "fecha": "Miércoles 2 de diciembre de 2026",
-  "actualizado": "06:55 h",
+  "actualizado": "18:50 h",
   "dato": {
     "cifra": "25.9%",
     "texto": "de las empresas del país fue víctima de algún delito en 2025; la cifra negra llegó a 91.8%.",
@@ -11,31 +11,31 @@
   "indicadores": [
     {
       "nombre": "Dólar (cierre)",
-      "valor": "$19.65",
-      "detalle": "Martes 1: baja 0.23% frente a 19.69 del cierre previo (Dow Jones vía Infobae)",
+      "valor": "$19.53",
+      "detalle": "Miércoles 2: el peso gana 0.54% frente a 19.6352 del martes (Banxico); FIX en 19.6127",
       "tendencia": "baja",
-      "nota": "2026-12-01-el-peso-cierra-en-19-65-por-dolar-con-una-ganancia-de-0-23"
+      "nota": "2026-12-02-el-peso-cierra-en-19-53-por-dolar-y-gana-0-54"
     },
     {
       "nombre": "Petróleo Brent",
-      "valor": "94.79 USD",
-      "detalle": "Martes 1, contrato de febrero: +4.81% por los incidentes con petroleros en Ormuz",
+      "valor": "95.33 USD",
+      "detalle": "Miércoles 2, contrato de febrero: +0.57% por nuevos incidentes con buques en Ormuz",
       "tendencia": "sube",
-      "nota": "2026-12-01-iran-dice-que-tres-petroleros-chocaron-con-minas-en-ormuz-el-brent-cie"
+      "nota": "2026-12-02-el-brent-cierra-en-95-33-dolares-por-nuevos-incidentes-con-buques-en-o"
     },
     {
       "nombre": "Bolsa (S&P/BMV IPC)",
-      "valor": "-0.41%",
-      "detalle": "Martes 1 (Investing.com); Peñoles, Coca-Cola Femsa y Banorte, las mayores bajas",
-      "tendencia": "baja",
-      "nota": "2026-12-01-la-bolsa-mexicana-arranca-diciembre-con-una-baja-de-0-41"
+      "valor": "72,078.39",
+      "detalle": "Miércoles 2: +0.55%, nuevo máximo histórico de cierre; +12.26% en el año (EFE)",
+      "tendencia": "sube",
+      "nota": "2026-12-02-la-bolsa-mexicana-marca-record-historico-cierra-en-72-078-puntos-con-a"
     },
     {
-      "nombre": "Inversión pública (octubre)",
-      "valor": "+31.2%",
-      "detalle": "Hacienda: 87,737 millones de pesos, alza real anual; quinto mes al alza",
+      "nombre": "PIB 2026 (pronóstico)",
+      "valor": "1.9%",
+      "detalle": "Encuesta Banxico de noviembre: sube desde 1.5%; inflación esperada al cierre, 4.0%",
       "tendencia": "sube",
-      "nota": "2026-12-01-la-inversion-publica-sube-31-2-en-octubre-y-suma-cinco-meses-al-alza"
+      "nota": "2026-12-02-analistas-suben-a-1-9-su-pronostico-de-crecimiento-para-2026-pero-espe"
     }
   ]
 }
