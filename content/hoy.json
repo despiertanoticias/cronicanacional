@@ -1,6 +1,6 @@
 {
   "fecha": "Jueves 3 de diciembre de 2026",
-  "actualizado": "06:45 h",
+  "actualizado": "18:40 h",
   "dato": {
     "cifra": "25.9%",
     "texto": "de las empresas del país fue víctima de algún delito en 2025; la cifra negra llegó a 91.8%.",
@@ -11,24 +11,24 @@
   "indicadores": [
     {
       "nombre": "Dólar (cierre)",
-      "valor": "$19.53",
-      "detalle": "Miércoles 2: el peso gana 0.54% frente a 19.6352 del martes (Banxico); FIX en 19.6127",
-      "tendencia": "baja",
-      "nota": "2026-12-02-el-peso-cierra-en-19-53-por-dolar-y-gana-0-54"
+      "valor": "$19.70",
+      "detalle": "Jueves 3: el peso pierde 0.88% frente a 19.53 del miércoles (Dow Jones vía Infobae)",
+      "tendencia": "sube",
+      "nota": "2026-12-03-el-peso-pierde-0-88-y-cierra-en-19-70-por-dolar-tras-dos-dias-de-ganan"
     },
     {
       "nombre": "Petróleo Brent",
-      "valor": "95.33 USD",
-      "detalle": "Miércoles 2, contrato de febrero: +0.57% por nuevos incidentes con buques en Ormuz",
-      "tendencia": "sube",
-      "nota": "2026-12-02-el-brent-cierra-en-95-33-dolares-por-nuevos-incidentes-con-buques-en-o"
+      "valor": "92.94 USD",
+      "detalle": "Jueves 3, contrato de febrero: −2.51% por alza de inventarios en EU",
+      "tendencia": "baja",
+      "nota": "2026-12-03-el-brent-cae-2-51-a-92-94-dolares-por-el-aumento-de-inventarios-en-est"
     },
     {
       "nombre": "Bolsa (S&P/BMV IPC)",
-      "valor": "72,078.39",
-      "detalle": "Miércoles 2: +0.55%, nuevo máximo histórico de cierre; +12.26% en el año (EFE)",
-      "tendencia": "sube",
-      "nota": "2026-12-02-la-bolsa-mexicana-marca-record-historico-cierra-en-72-078-puntos-con-a"
+      "valor": "71,732.46",
+      "detalle": "Jueves 3: −0.48%, tras el récord de 72,078.39 del miércoles",
+      "tendencia": "baja",
+      "nota": "2026-12-03-la-bolsa-mexicana-baja-0-48-y-se-aleja-de-su-record-cierra-en-71-732-p"
     },
     {
       "nombre": "PIB 2026 (pronóstico)",
