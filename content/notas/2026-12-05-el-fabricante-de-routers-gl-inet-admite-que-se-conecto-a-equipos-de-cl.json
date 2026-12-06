@@ -1,0 +1,18 @@
+{
+  "titulo": "El fabricante de routers GL.iNet admite que se conectó a equipos de clientes tras un ciberataque",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-05T18:31",
+  "resumen": "La empresa reconoció que sus técnicos abrieron conexiones remotas con permisos totales el 20 y 21 de noviembre para contener un ataque a su servicio en la nube GoodCloud, por el que se instaló malware en algunos routers y equipos KVM. Pidió disculpas por no informarlo antes, anunció una auditoría externa y recomendó actualizar el firmware y cambiar contraseñas y llaves VPN y SSH.",
+  "cuerpo": "",
+  "imagen_tema": "tech",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Infobae",
+      "enlace": "https://www.infobae.com/tecno/2026/12/05/el-fabricante-de-routers-glinet-admitio-que-se-conecto-por-su-cuenta-a-equipos-de-clientes-tras-un-ciberataque/"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}
