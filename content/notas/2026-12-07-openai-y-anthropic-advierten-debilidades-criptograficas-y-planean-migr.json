@@ -1,0 +1,22 @@
+{
+  "titulo": "OpenAI y Anthropic advierten debilidades criptográficas y planean migrar a cifrado poscuántico",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-07T18:32",
+  "resumen": "OpenAI y Anthropic difundieron un pronunciamiento conjunto sobre investigación en criptografía en el que reportan debilidades en algunos sistemas de cifrado; ambas prevén migrar a criptografía poscuántica en el primer semestre de 2027.",
+  "cuerpo": "",
+  "imagen_tema": "tech",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Reviblog",
+      "enlace": "https://reviblog.net/2026/12/07/resumen-tech-semanal-07-diciembre-2026/"
+    },
+    {
+      "medio": "FDD",
+      "enlace": "https://www.fdd.org/overnight-brief/december-7-2026/"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}

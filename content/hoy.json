@@ -1,6 +1,6 @@
 {
   "fecha": "Lunes 7 de diciembre de 2026",
-  "actualizado": "06:54 h",
+  "actualizado": "18:55 h",
   "dato": {
     "cifra": "25.9%",
     "texto": "de las empresas del país fue víctima de algún delito en 2025; la cifra negra llegó a 91.8%.",
@@ -11,31 +11,31 @@
   "indicadores": [
     {
       "nombre": "Dólar (cierre)",
-      "valor": "$19.81",
-      "detalle": "Viernes 4 (Banxico): el peso pierde 0.70% en la semana y toca su nivel más débil desde abril de 2025",
+      "valor": "$19.82",
+      "detalle": "Lunes 7 (Banxico): el peso se deprecia 0.07% en la semana de la decisión de la Fed",
       "tendencia": "sube",
-      "nota": "2026-12-06-el-peso-suma-otra-semana-de-perdidas-y-toca-su-nivel-mas-debil-desde-a"
+      "nota": "2026-12-07-la-bolsa-mexicana-cae-0-81-y-el-peso-cierra-en-19-82-por-dolar"
     },
     {
       "nombre": "Petróleo Brent",
-      "valor": "91.63 USD",
-      "detalle": "Viernes 4, contrato de febrero: −1.41% por expectativas de exceso de oferta",
+      "valor": "89.55 USD",
+      "detalle": "Lunes 7, contrato de febrero: −0.38% por previsión de excedente de oferta",
       "tendencia": "baja",
-      "nota": "2026-12-04-el-brent-cae-1-41-y-cierra-la-semana-en-91-63-dolares-por-barril"
+      "nota": "2026-12-07-el-brent-baja-0-38-y-cierra-en-89-55-dolares-por-barril"
     },
     {
       "nombre": "Bolsa (S&P/BMV IPC)",
-      "valor": "71,646.62",
-      "detalle": "Viernes 4: −0.12% (−85.84 puntos) en una jornada de caídas en Wall Street",
+      "valor": "70,972.50",
+      "detalle": "Lunes 7: −0.81%, cuarta caída en cinco sesiones; +10.36% en el año",
       "tendencia": "baja",
-      "nota": "2026-12-04-la-bolsa-mexicana-baja-0-12-y-cierra-en-71-646-puntos-orbia-sube-por-l"
+      "nota": "2026-12-07-la-bolsa-mexicana-cae-0-81-y-el-peso-cierra-en-19-82-por-dolar"
     },
     {
-      "nombre": "Ventas del Buen Fin 2026",
-      "valor": "241,500 mdp",
-      "detalle": "Récord: 10.2% más que en 2025 (219,200 mdp), según SE, SAT y ANTAD",
+      "nombre": "Salario mínimo 2027",
+      "valor": "$348.12 diarios",
+      "detalle": "Alza de 10.5% desde el 1 de enero; frontera norte: $462.91 (+5%)",
       "tendencia": "sube",
-      "nota": "2026-12-05-el-buen-fin-2026-rompe-record-con-ventas-por-241-500-millones-de-pesos"
+      "nota": "2026-12-07-salario-minimo-sube-10-5-en-2027-quedara-en-348-12-pesos-diarios"
     }
   ]
 }
