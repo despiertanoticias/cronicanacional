@@ -1,12 +1,12 @@
 {
-  "fecha": "Martes 8 de diciembre de 2026",
-  "actualizado": "18:35 h",
+  "fecha": "Miércoles 9 de diciembre de 2026",
+  "actualizado": "06:45 h",
   "dato": {
-    "cifra": "25.9%",
-    "texto": "de las empresas del país fue víctima de algún delito en 2025; la cifra negra llegó a 91.8%.",
-    "detalle": "Unos 1.4 millones de establecimientos; costo de 115,100 millones de pesos (0.46% del PIB)",
-    "fuente": "INEGI, ENVE 2026",
-    "enlace": "https://www.inegi.org.mx/programas/enve/"
+    "cifra": "3.88%",
+    "texto": "fue la inflación anual de noviembre de 2026, su cuarto mes consecutivo al alza.",
+    "detalle": "Subyacente: 3.65%, la más baja desde marzo de 2025; no subyacente: 4.65%",
+    "fuente": "INEGI, INPC noviembre 2026",
+    "enlace": "https://www.inegi.org.mx/temas/inpc/"
   },
   "indicadores": [
     {

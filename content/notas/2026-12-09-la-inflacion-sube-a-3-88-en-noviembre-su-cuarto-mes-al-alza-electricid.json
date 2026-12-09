@@ -1,0 +1,22 @@
+{
+  "titulo": "La inflación sube a 3.88% en noviembre, su cuarto mes al alza; electricidad y jitomate pesan",
+  "seccion": "economia",
+  "fecha": "2026-12-09T06:39",
+  "resumen": "Los precios al consumidor subieron 3.88% anual en noviembre, de acuerdo con el Inegi, y la inflación acumuló cuatro meses de aceleración. La subyacente, que excluye productos volátiles, bajó a 3.65%, su menor nivel desde marzo de 2025, mientras que la no subyacente llegó a 4.65%. En el mes, la electricidad aumentó 20.74% y el jitomate 41.39%.",
+  "cuerpo": "La cifra se acerca al techo del rango de tolerancia del Banco de México, de 3% más o menos un punto. Además de la luz y el jitomate, el tomate verde fue otro de los productos que presionaron los precios al alza.",
+  "imagen_tema": "centro",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "El CEO",
+      "enlace": "https://elceo.com/economia/electricidad-jitomate-provocan-repunte-precios-inflacion-acelera-noviembre-2026/"
+    },
+    {
+      "medio": "Inegi",
+      "enlace": "https://www.inegi.org.mx/temas/inpc/"
+    }
+  ],
+  "destacada": true,
+  "autor": "Redacción"
+}

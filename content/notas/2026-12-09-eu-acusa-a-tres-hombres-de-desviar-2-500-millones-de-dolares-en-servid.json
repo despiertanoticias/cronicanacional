@@ -1,0 +1,22 @@
+{
+  "titulo": "EU acusa a tres hombres de desviar 2,500 millones de dólares en servidores con chips de Nvidia hacia China",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-09T06:23",
+  "resumen": "Fiscales federales de Nueva York presentaron cargos contra Shuwei Shao, Yih-Shyan Liaw y Ruei-Tsang Chang por presuntamente comprar unos 2,500 millones de dólares en servidores con procesadores B200 y H200 de Nvidia para revenderlos a la firma Megaspeed, con sede en Singapur, en violación de los controles de exportación.",
+  "cuerpo": "Se les acusa de violar la Ley de Reforma del Control de Exportaciones, conspiración para contrabando y conspiración para defraudar a EU. Según la acusación, el esquema comenzó después de que Nvidia bloqueó a Megaspeed como cliente en febrero de 2025. Nadie de Megaspeed ni de Nvidia fue acusado.",
+  "imagen_tema": "tech2",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
+    },
+    {
+      "medio": "Departamento de Justicia de EU",
+      "enlace": "https://www.justice.gov/usao-sdny/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}
