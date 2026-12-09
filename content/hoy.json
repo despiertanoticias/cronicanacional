@@ -1,6 +1,6 @@
 {
   "fecha": "Martes 8 de diciembre de 2026",
-  "actualizado": "07:05 h",
+  "actualizado": "18:35 h",
   "dato": {
     "cifra": "25.9%",
     "texto": "de las empresas del país fue víctima de algún delito en 2025; la cifra negra llegó a 91.8%.",
@@ -11,24 +11,24 @@
   "indicadores": [
     {
       "nombre": "Dólar (cierre)",
-      "valor": "$19.82",
-      "detalle": "Lunes 7 (Banxico): el peso se deprecia 0.07% en la semana de la decisión de la Fed",
+      "valor": "$19.87",
+      "detalle": "Martes 8: cuarta jornada a la baja del peso; máximo intradía de 19.96, el más alto de 2026",
       "tendencia": "sube",
-      "nota": "2026-12-07-la-bolsa-mexicana-cae-0-81-y-el-peso-cierra-en-19-82-por-dolar"
+      "nota": "2026-12-08-el-peso-suma-cuatro-jornadas-a-la-baja-y-cierra-cerca-de-19-87-por-dol"
     },
     {
       "nombre": "Petróleo Brent",
-      "valor": "89.55 USD",
-      "detalle": "Lunes 7, contrato de febrero: −0.38% por previsión de excedente de oferta",
-      "tendencia": "baja",
-      "nota": "2026-12-07-el-brent-baja-0-38-y-cierra-en-89-55-dolares-por-barril"
+      "valor": "90.60 USD",
+      "detalle": "Martes 8, contrato de febrero: +0.79%; WTI en 82.12 dólares",
+      "tendencia": "sube",
+      "nota": "2026-12-08-el-brent-sube-0-79-y-cierra-en-90-60-dolares-por-barril"
     },
     {
       "nombre": "Bolsa (S&P/BMV IPC)",
-      "valor": "70,972.50",
-      "detalle": "Lunes 7: −0.81%, cuarta caída en cinco sesiones; +10.36% en el año",
+      "valor": "70,871.57",
+      "detalle": "Martes 8: −0.14%; Wall Street cierra al alza",
       "tendencia": "baja",
-      "nota": "2026-12-07-la-bolsa-mexicana-cae-0-81-y-el-peso-cierra-en-19-82-por-dolar"
+      "nota": "2026-12-08-la-bolsa-mexicana-cae-0-14-mientras-wall-street-sube"
     },
     {
       "nombre": "Salario mínimo 2027",
