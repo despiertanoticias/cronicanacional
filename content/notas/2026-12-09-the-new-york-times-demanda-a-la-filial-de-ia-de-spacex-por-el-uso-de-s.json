@@ -1,0 +1,18 @@
+{
+  "titulo": "The New York Times demanda a la filial de IA de SpaceX por el uso de sus notas en Grok",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-09T18:15",
+  "resumen": "El diario presentó el 7 de diciembre una demanda federal en California contra SpaceX Super Intelligence, antes xAI. La acusa de entrenar a Grok con millones de sus artículos y de reproducir contenido de pago en las respuestas del asistente. Pide una indemnización y la destrucción de los modelos y datos que incluyan sus obras. La empresa no había respondido a la solicitud de comentarios de CNBC.",
+  "cuerpo": "",
+  "imagen_tema": "tech",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Infobae",
+      "enlace": "https://www.infobae.com/tecno/2026/12/09/the-new-york-times-demando-a-spacex-por-utilizar-sus-notas-pagas-en-las-respuestas-de-grok/"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}

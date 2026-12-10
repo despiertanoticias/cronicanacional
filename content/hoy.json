@@ -1,6 +1,6 @@
 {
   "fecha": "Miércoles 9 de diciembre de 2026",
-  "actualizado": "06:45 h",
+  "actualizado": "18:35 h",
   "dato": {
     "cifra": "3.88%",
     "texto": "fue la inflación anual de noviembre de 2026, su cuarto mes consecutivo al alza.",
@@ -11,31 +11,31 @@
   "indicadores": [
     {
       "nombre": "Dólar (cierre)",
-      "valor": "$19.87",
-      "detalle": "Martes 8: cuarta jornada a la baja del peso; máximo intradía de 19.96, el más alto de 2026",
-      "tendencia": "sube",
-      "nota": "2026-12-08-el-peso-suma-cuatro-jornadas-a-la-baja-y-cierra-cerca-de-19-87-por-dol"
+      "valor": "$19.77",
+      "detalle": "Miércoles 9, dato de Banxico: el peso gana 0.53% tras cuatro jornadas a la baja; FIX en 19.7590",
+      "tendencia": "baja",
+      "nota": "2026-12-09-el-peso-corta-su-racha-de-cuatro-caidas-y-cierra-en-19-77-por-dolar"
     },
     {
       "nombre": "Petróleo Brent",
-      "valor": "90.60 USD",
-      "detalle": "Martes 8, contrato de febrero: +0.79%; WTI en 82.12 dólares",
-      "tendencia": "sube",
-      "nota": "2026-12-08-el-brent-sube-0-79-y-cierra-en-90-60-dolares-por-barril"
+      "valor": "89.68 USD",
+      "detalle": "Miércoles 9, contrato de febrero: −1.18%; WTI en 82.01 dólares",
+      "tendencia": "baja",
+      "nota": "2026-12-09-el-brent-cae-1-18-y-cierra-en-89-68-dolares-tras-el-alza-de-inventario"
     },
     {
       "nombre": "Bolsa (S&P/BMV IPC)",
-      "valor": "70,871.57",
-      "detalle": "Martes 8: −0.14%; Wall Street cierra al alza",
-      "tendencia": "baja",
-      "nota": "2026-12-08-la-bolsa-mexicana-cae-0-14-mientras-wall-street-sube"
+      "valor": "71,062.25",
+      "detalle": "Miércoles 9: +0.27%; rompe cuatro sesiones de caídas",
+      "tendencia": "sube",
+      "nota": "2026-12-09-la-bolsa-mexicana-sube-0-27-y-rompe-cuatro-jornadas-de-perdidas"
     },
     {
-      "nombre": "Salario mínimo 2027",
-      "valor": "$348.12 diarios",
-      "detalle": "Alza de 10.5% desde el 1 de enero; frontera norte: $462.91 (+5%)",
+      "nombre": "Tasa de la Fed",
+      "valor": "4% a 4.25%",
+      "detalle": "Miércoles 9: alza de un cuarto de punto, por unanimidad",
       "tendencia": "sube",
-      "nota": "2026-12-07-salario-minimo-sube-10-5-en-2027-quedara-en-348-12-pesos-diarios"
+      "nota": "2026-12-09-la-fed-sube-su-tasa-a-un-rango-de-4-a-4-25-en-una-decision-unanime"
     }
   ]
 }
