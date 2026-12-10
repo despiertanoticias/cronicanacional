@@ -1,6 +1,6 @@
 {
-  "fecha": "Miércoles 9 de diciembre de 2026",
-  "actualizado": "18:35 h",
+  "fecha": "Jueves 10 de diciembre de 2026",
+  "actualizado": "06:38 h",
   "dato": {
     "cifra": "3.88%",
     "texto": "fue la inflación anual de noviembre de 2026, su cuarto mes consecutivo al alza.",
@@ -12,9 +12,9 @@
     {
       "nombre": "Dólar (cierre)",
       "valor": "$19.77",
-      "detalle": "Miércoles 9, dato de Banxico: el peso gana 0.53% tras cuatro jornadas a la baja; FIX en 19.7590",
+      "detalle": "Cierre del miércoles 9, dato de Banxico: el peso ganó 0.53%; este jueves abre en 19.81",
       "tendencia": "baja",
-      "nota": "2026-12-09-el-peso-corta-su-racha-de-cuatro-caidas-y-cierra-en-19-77-por-dolar"
+      "nota": "2026-12-10-el-dolar-abre-en-19-81-pesos-un-alza-de-0-21-tras-la-decision-de-la-fe"
     },
     {
       "nombre": "Petróleo Brent",
@@ -31,11 +31,11 @@
       "nota": "2026-12-09-la-bolsa-mexicana-sube-0-27-y-rompe-cuatro-jornadas-de-perdidas"
     },
     {
-      "nombre": "Tasa de la Fed",
-      "valor": "4% a 4.25%",
-      "detalle": "Miércoles 9: alza de un cuarto de punto, por unanimidad",
+      "nombre": "PIB 2026 (pronóstico S&P)",
+      "valor": "1.8%",
+      "detalle": "Antes 1.3%; calificación BBB confirmada, con perspectiva negativa",
       "tendencia": "sube",
-      "nota": "2026-12-09-la-fed-sube-su-tasa-a-un-rango-de-4-a-4-25-en-una-decision-unanime"
+      "nota": "2026-12-10-s-p-sube-a-1-8-su-pronostico-de-crecimiento-para-mexico-en-2026-pero-m"
     }
   ]
 }
