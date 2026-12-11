@@ -1,6 +1,6 @@
 {
-  "fecha": "Jueves 10 de diciembre de 2026",
-  "actualizado": "19:25 h",
+  "fecha": "Viernes 11 de diciembre de 2026",
+  "actualizado": "06:55 h",
   "dato": {
     "cifra": "3.88%",
     "texto": "fue la inflación anual de noviembre de 2026, su cuarto mes consecutivo al alza.",
@@ -12,9 +12,9 @@
     {
       "nombre": "Dólar (cierre)",
       "valor": "$20.01",
-      "detalle": "Cierre del jueves 10, dato de Banxico (20.0148): el peso perdió 1.22%; primera vez arriba de 20",
+      "detalle": "Cierre del jueves 10, dato de Banxico (20.0148). El viernes abrió en 19.91 (−0.55%)",
       "tendencia": "sube",
-      "nota": "2026-12-10-el-dolar-supera-los-20-pesos-el-peso-cae-1-22-y-cierra-en-20-0148-segu"
+      "nota": "2026-12-11-el-peso-abre-el-viernes-con-recuperacion-el-dolar-baja-0-55-a-19-91-pe"
     },
     {
       "nombre": "Petróleo Brent",
@@ -31,11 +31,11 @@
       "nota": "2026-12-10-la-bolsa-mexicana-se-desploma-2-28-y-cierra-en-69-440-puntos"
     },
     {
-      "nombre": "PIB 2026 (pronóstico S&P)",
-      "valor": "1.8%",
-      "detalle": "Antes 1.3%; calificación BBB confirmada, con perspectiva negativa",
-      "tendencia": "sube",
-      "nota": "2026-12-10-s-p-sube-a-1-8-su-pronostico-de-crecimiento-para-mexico-en-2026-pero-m"
+      "nombre": "Dow Jones",
+      "valor": "49,124.93",
+      "detalle": "Jueves 10: −3.17% (−1,610 puntos); S&P 500 −2.95%, Nasdaq −3.02%",
+      "tendencia": "baja",
+      "nota": "2026-12-11-wall-street-se-desploma-el-dow-jones-cae-3-17-y-pierde-los-50-mil-punt"
     }
   ]
 }
