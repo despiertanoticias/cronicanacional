@@ -1,0 +1,22 @@
+{
+  "titulo": "La Bolsa Mexicana se desploma 2.28% y cierra en 69,440 puntos",
+  "seccion": "economia",
+  "fecha": "2026-12-10T19:14",
+  "resumen": "El S&P/BMV IPC terminó la sesión del jueves en 69,440.61 unidades, una caída de 2.28% (1,621.64 puntos). El retroceso coincidió con la depreciación del peso tras el alza de tasas de la Reserva Federal, que deja el diferencial entre Banxico (6.25%) y la Fed en 200 puntos base, un mínimo, según el reporte de Investing.com.",
+  "cuerpo": "",
+  "imagen_tema": "bolsa",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Investing.com",
+      "enlace": "https://es.investing.com/news/stock-market-news/mxn-ars-cop-clp-bolsas-y-divisas-de-america-latina-al-cierre-10-de-diciembre-3961808"
+    },
+    {
+      "medio": "Milenio",
+      "enlace": "https://www.milenio.com/negocios/bolsa-mexicana-de-valores-hoy-10-de-diciembre-2026-cae"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}

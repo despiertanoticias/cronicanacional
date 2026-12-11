@@ -1,0 +1,18 @@
+{
+  "titulo": "Hackeo al aeropuerto de Changi expone datos de pasaporte de 1.7 millones de pasajeros",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-10T19:03",
+  "resumen": "El operador del aeropuerto Changi de Singapur informó que detectó el 6 de diciembre un acceso no autorizado a un entorno en la nube con datos de reservaciones, incluida información de pasaportes de alrededor de 1.7 millones de pasajeros. Según la revisión inicial no se comprometieron tarjetas ni datos bancarios, y las operaciones de vuelo siguen normales. Pidió a los viajeros estar atentos a intentos de phishing.",
+  "cuerpo": "",
+  "imagen_tema": "tech",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "AsiaOne",
+      "enlace": "https://www.asiaone.com/singapore/changi-airport-cybersecurity-incident-passenger-data"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}

@@ -1,6 +1,6 @@
 {
   "fecha": "Jueves 10 de diciembre de 2026",
-  "actualizado": "06:38 h",
+  "actualizado": "19:25 h",
   "dato": {
     "cifra": "3.88%",
     "texto": "fue la inflación anual de noviembre de 2026, su cuarto mes consecutivo al alza.",
@@ -11,24 +11,24 @@
   "indicadores": [
     {
       "nombre": "Dólar (cierre)",
-      "valor": "$19.77",
-      "detalle": "Cierre del miércoles 9, dato de Banxico: el peso ganó 0.53%; este jueves abre en 19.81",
-      "tendencia": "baja",
-      "nota": "2026-12-10-el-dolar-abre-en-19-81-pesos-un-alza-de-0-21-tras-la-decision-de-la-fe"
+      "valor": "$20.01",
+      "detalle": "Cierre del jueves 10, dato de Banxico (20.0148): el peso perdió 1.22%; primera vez arriba de 20",
+      "tendencia": "sube",
+      "nota": "2026-12-10-el-dolar-supera-los-20-pesos-el-peso-cae-1-22-y-cierra-en-20-0148-segu"
     },
     {
       "nombre": "Petróleo Brent",
-      "valor": "89.68 USD",
-      "detalle": "Miércoles 9, contrato de febrero: −1.18%; WTI en 82.01 dólares",
-      "tendencia": "baja",
-      "nota": "2026-12-09-el-brent-cae-1-18-y-cierra-en-89-68-dolares-tras-el-alza-de-inventario"
+      "valor": "90.18 USD",
+      "detalle": "Jueves 10, contrato de febrero: +0.54%; WTI en 81.91 dólares",
+      "tendencia": "sube",
+      "nota": "2026-12-10-el-brent-sube-0-54-a-90-18-dolares-el-wti-baja-a-81-91-por-mayores-inv"
     },
     {
       "nombre": "Bolsa (S&P/BMV IPC)",
-      "valor": "71,062.25",
-      "detalle": "Miércoles 9: +0.27%; rompe cuatro sesiones de caídas",
-      "tendencia": "sube",
-      "nota": "2026-12-09-la-bolsa-mexicana-sube-0-27-y-rompe-cuatro-jornadas-de-perdidas"
+      "valor": "69,440.61",
+      "detalle": "Jueves 10: −2.28%, tras el alza de tasas de la Fed",
+      "tendencia": "baja",
+      "nota": "2026-12-10-la-bolsa-mexicana-se-desploma-2-28-y-cierra-en-69-440-puntos"
     },
     {
       "nombre": "PIB 2026 (pronóstico S&P)",
