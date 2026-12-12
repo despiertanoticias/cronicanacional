@@ -1,0 +1,18 @@
+{
+  "titulo": "Hackeo a la financiera Avant expone datos de casi 11 millones de personas",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-11T18:32",
+  "resumen": "La financiera estadounidense Avant notificó que un ataque informático afectó a 10,986,148 personas. Los intrusos accedieron desde abril con credenciales de un proveedor externo y los datos expuestos pueden incluir nombres, números de seguridad social, identificaciones oficiales y cuentas bancarias. El grupo de extorsión N0n se atribuyó el ataque y dijo que la empresa se negó a pagar un rescate.",
+  "cuerpo": "",
+  "imagen_tema": "tech",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "SecurityWeek",
+      "enlace": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}
