@@ -1,0 +1,18 @@
+{
+  "titulo": "OpenAI presenta GPT-Astra 6.3 y asegura que cuesta diez veces menos por tarea que su rival",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-12T06:27",
+  "resumen": "OpenAI lanzó GPT-Astra 6.3, menos de un mes después de la versión 6.2, y afirmó que cada tarea cuesta unas diez veces menos que con Claude Fable 5.2, de Anthropic, además de superar a sus competidores en una prueba de programación. Sam Altman dijo que la empresa dejará de lado modelos especializados como Codex y Sora para priorizar sistemas generalistas.",
+  "cuerpo": "",
+  "imagen_tema": "tech",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Semana / AFP",
+      "enlace": "https://www.semana.com/tecnologia/articulo/openai-presento-un-nuevo-modelo-de-ia-que-promete-realizar-tareas-a-un-costo-diez-veces-menor-que-su-rival/202625/"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}
