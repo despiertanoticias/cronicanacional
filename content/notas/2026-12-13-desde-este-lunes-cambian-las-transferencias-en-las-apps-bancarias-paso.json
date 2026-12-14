@@ -1,0 +1,22 @@
+{
+  "titulo": "Desde este lunes cambian las transferencias en las apps bancarias: pasos iguales y envíos con número de celular",
+  "seccion": "economia",
+  "fecha": "2026-12-13T18:43",
+  "resumen": "A partir del 14 de diciembre los bancos deben aplicar las circulares 9/2026 y 10/2026 del Banco de México, que homologan las transferencias desde aplicaciones móviles. La opción deberá estar visible en la app y seguir cuatro pasos: inicio, captura de datos, revisión y autorización, y aviso del resultado; antes de enviar se mostrará el monto, el nombre del beneficiario, la cuenta destino y el banco receptor. Además de la CLABE o la tarjeta, se podrá usar el celular del destinatario (vía DiMo, si lo tiene vinculado) o un código QR, y en las transferencias SPEI se podrá consultar la clave de rastreo y el comprobante electrónico.",
+  "cuerpo": "",
+  "imagen_tema": "bolsa",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "UnoTV",
+      "enlace": "https://www.unotv.com/negocios/usas-la-app-de-tu-banco-estos-son-los-cambios-para-las-transferencias-desde-manana/"
+    },
+    {
+      "medio": "La Razón",
+      "enlace": "https://www.razon.com.mx/negocios/2026/12/11/estas-son-la-nuevas-reglas-para-las-transferencias-bancarias-a-partir-del-14-de-diciembre/"
+    }
+  ],
+  "destacada": true,
+  "autor": "Redacción"
+}
