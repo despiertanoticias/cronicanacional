@@ -1,6 +1,6 @@
 {
   "fecha": "Lunes 14 de diciembre de 2026",
-  "actualizado": "06:45 h",
+  "actualizado": "18:45 h",
   "dato": {
     "cifra": "3.88%",
     "texto": "fue la inflación anual de noviembre de 2026, su cuarto mes consecutivo al alza.",
@@ -11,31 +11,31 @@
   "indicadores": [
     {
       "nombre": "Dólar (cierre)",
-      "valor": "$19.86",
-      "detalle": "Viernes 11: el peso gana 0.77% frente al cierre del jueves (20.0148); FIX de Banxico en 19.9222",
+      "valor": "$19.81",
+      "detalle": "Lunes 14: el peso gana 0.25% en el mercado spot; rango del día de 19.7970 a 19.9180",
       "tendencia": "baja",
-      "nota": "2026-12-11-el-peso-cierra-la-semana-con-avance-el-dolar-baja-0-77-y-termina-en-19"
+      "nota": "2026-12-14-el-peso-cierra-con-ligera-ganancia-en-19-81-por-dolar-pese-a-la-falta"
     },
     {
       "nombre": "Petróleo Brent",
-      "valor": "85.48 USD",
-      "detalle": "Lunes 14, primeras operaciones: +0.84% tras su peor semana desde agosto; WTI 77.80 (+0.78%)",
-      "tendencia": "sube",
-      "nota": "2026-12-14-el-petroleo-rebota-al-inicio-de-la-semana-brent-sube-a-85-48-dolares-t"
+      "valor": "84.78 USD",
+      "detalle": "Lunes 14: cierre prácticamente sin cambio frente al viernes; WTI 77.52 (+0.4%)",
+      "tendencia": "igual",
+      "nota": "2026-12-14-la-bolsa-mexicana-cae-0-97-y-cierra-en-68-462-puntos-antes-de-la-decis"
     },
     {
       "nombre": "Bolsa (S&P/BMV IPC)",
-      "valor": "69,131.93",
-      "detalle": "Viernes 11: −0.53%; pérdida semanal de 3.39%",
+      "valor": "68,462.61",
+      "detalle": "Lunes 14: −0.97% (−669.32 puntos); Dow Jones −1.0% y S&P 500 −1.2%",
       "tendencia": "baja",
-      "nota": "2026-12-11-la-bolsa-mexicana-pierde-3-39-en-la-semana-y-cierra-en-69-131-puntos"
+      "nota": "2026-12-14-la-bolsa-mexicana-cae-0-97-y-cierra-en-68-462-puntos-antes-de-la-decis"
     },
     {
-      "nombre": "Dow Jones",
-      "valor": "48,993.88",
-      "detalle": "Viernes 11: −0.31%; S&P 500 +0.28% y Nasdaq +1.09%",
-      "tendencia": "baja",
-      "nota": "2026-12-11-la-bolsa-mexicana-pierde-3-39-en-la-semana-y-cierra-en-69-131-puntos"
+      "nombre": "Tasa objetivo Banxico",
+      "valor": "6.25%",
+      "detalle": "Última decisión del año, el jueves 17 de diciembre",
+      "tendencia": "igual",
+      "nota": "2026-12-14-banxico-cierra-el-ano-el-jueves-con-su-ultima-decision-de-tasas-la-sem"
     }
   ]
 }
