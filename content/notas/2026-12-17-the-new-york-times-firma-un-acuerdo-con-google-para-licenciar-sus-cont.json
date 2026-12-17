@@ -1,0 +1,18 @@
+{
+  "titulo": "The New York Times firma un acuerdo con Google para licenciar sus contenidos a la inteligencia artificial",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-17T07:23",
+  "resumen": "The New York Times anunció un acuerdo plurianual con Google que amplía su alianza comercial: permitirá mostrar resúmenes y fragmentos de sus notas en los productos de IA de la empresa y, según una persona enterada citada por TheWrap, usar sus textos para entrenar los modelos de Google. No se revelaron los términos económicos. El diario mantiene la demanda por derechos de autor que presentó en 2023 contra OpenAI y Microsoft.",
+  "cuerpo": "",
+  "imagen_tema": "tech",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "TheWrap",
+      "enlace": "https://thewrap.com/media-platforms/journalism/new-york-times-google-ai-content-licensing-deal"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}

@@ -1,6 +1,6 @@
 {
-  "fecha": "Miércoles 16 de diciembre de 2026",
-  "actualizado": "18:50 h",
+  "fecha": "Jueves 17 de diciembre de 2026",
+  "actualizado": "07:40 h",
   "dato": {
     "cifra": "3.88%",
     "texto": "fue la inflación anual de noviembre de 2026, su cuarto mes consecutivo al alza.",
@@ -12,9 +12,9 @@
     {
       "nombre": "Dólar (cierre)",
       "valor": "$19.99",
-      "detalle": "Miércoles 16: el peso se deprecia cerca de 0.5%; cerró en 19.994 (Expansión)",
+      "detalle": "Miércoles 16: el peso se deprecia cerca de 0.5%; cerró en 19.994 (Expansión). Jueves abre en 19.88",
       "tendencia": "sube",
-      "nota": "2026-12-16-el-peso-cierra-en-19-99-por-dolar-a-menos-de-un-centavo-de-los-20-en-l"
+      "nota": "2026-12-17-el-peso-abre-en-19-88-por-dolar-y-gana-0-58-horas-antes-de-la-ultima-d"
     },
     {
       "nombre": "Petróleo Brent",
@@ -33,9 +33,9 @@
     {
       "nombre": "Tasa objetivo Banxico",
       "valor": "6.25%",
-      "detalle": "Última decisión del año, mañana jueves 17 de diciembre",
+      "detalle": "Banxico anuncia hoy a las 13:00 h su última decisión de 2026; se prevé que la mantenga",
       "tendencia": "igual",
-      "nota": "2026-12-14-banxico-cierra-el-ano-el-jueves-con-su-ultima-decision-de-tasas-la-sem"
+      "nota": "2026-12-17-el-peso-abre-en-19-88-por-dolar-y-gana-0-58-horas-antes-de-la-ultima-d"
     }
   ]
 }
