@@ -1,6 +1,6 @@
 {
   "fecha": "Miércoles 16 de diciembre de 2026",
-  "actualizado": "06:50 h",
+  "actualizado": "18:50 h",
   "dato": {
     "cifra": "3.88%",
     "texto": "fue la inflación anual de noviembre de 2026, su cuarto mes consecutivo al alza.",
@@ -11,24 +11,24 @@
   "indicadores": [
     {
       "nombre": "Dólar (cierre)",
-      "valor": "$19.89",
-      "detalle": "Martes 15: el peso retrocede 0.43% frente a 19.81 del lunes (Dow Jones)",
+      "valor": "$19.99",
+      "detalle": "Miércoles 16: el peso se deprecia cerca de 0.5%; cerró en 19.994 (Expansión)",
       "tendencia": "sube",
-      "nota": "2026-12-15-el-peso-cierra-en-19-89-por-dolar-y-retrocede-0-43"
+      "nota": "2026-12-16-el-peso-cierra-en-19-99-por-dolar-a-menos-de-un-centavo-de-los-20-en-l"
     },
     {
       "nombre": "Petróleo Brent",
-      "valor": "83.87 USD",
-      "detalle": "Martes 15, durante la jornada: −1.05%; WTI 77.02 (−0.64%)",
-      "tendencia": "baja",
-      "nota": "2026-12-15-el-petroleo-baja-mas-de-1-el-brent-cotiza-en-83-87-dolares-pese-a-nuev"
+      "valor": "86.18 USD",
+      "detalle": "Miércoles 16: +3.66%; WTI 78.34 (+2.97%)",
+      "tendencia": "sube",
+      "nota": "2026-12-16-el-brent-rebota-3-66-y-cierra-en-86-18-dolares-por-la-baja-de-inventar"
     },
     {
       "nombre": "Bolsa (S&P/BMV IPC)",
-      "valor": "−0.44%",
-      "detalle": "Martes 15: mínimo de un mes; FEMSA +2.49%, Grupo México −2.50%",
+      "valor": "−0.92%",
+      "detalle": "Miércoles 16: 67,487.94 puntos, quinta caída seguida y mínimo desde el 14 de octubre",
       "tendencia": "baja",
-      "nota": "2026-12-15-la-bolsa-mexicana-cae-0-44-y-toca-su-nivel-mas-bajo-en-un-mes"
+      "nota": "2026-12-16-la-bolsa-mexicana-cae-0-92-y-suma-cinco-sesiones-a-la-baja-cierra-en-s"
     },
     {
       "nombre": "Tasa objetivo Banxico",
