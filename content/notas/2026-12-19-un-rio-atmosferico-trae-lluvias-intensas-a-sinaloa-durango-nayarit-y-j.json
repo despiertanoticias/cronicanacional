@@ -1,0 +1,22 @@
+{
+  "titulo": "Un río atmosférico trae lluvias intensas a Sinaloa, Durango, Nayarit y Jalisco y posibles nevadas en seis estados",
+  "seccion": "nacional",
+  "fecha": "2026-12-19T06:55",
+  "resumen": "El Servicio Meteorológico Nacional prevé para este sábado lluvias intensas en Sinaloa, Durango, Nayarit y Jalisco, muy fuertes en Veracruz y Tabasco, y fuertes en Oaxaca, Chiapas, Campeche y Quintana Roo, por un río atmosférico que interactúa con una vaguada. Se espera nieve o aguanieve en sierras de Chihuahua, Durango, Zacatecas, Coahuila, San Luis Potosí y Nuevo León, y heladas en la Mesa Central y la Mesa del Norte. El frente frío 13 ya está sobre el Caribe.",
+  "cuerpo": "",
+  "imagen_tema": "lluvia",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Infobae",
+      "enlace": "https://www.infobae.com/mexico/2026/12/19/en-vivo-clima-cdmx-y-resto-de-mexico-hoy-sabado-19-de-diciembre-se-preven-lluvias-intensas-y-nieve-en-seis-estados/"
+    },
+    {
+      "medio": "El Cronista",
+      "enlace": "https://www.cronista.com/mexico/actualidad-mx/un-rio-atmosferico-y-una-nueva-masa-de-aire-frio-golpearan-al-pais-este-sabado-19-de-diciembre-los-6-estados-con-lluvias-muy-fuertes/"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}
