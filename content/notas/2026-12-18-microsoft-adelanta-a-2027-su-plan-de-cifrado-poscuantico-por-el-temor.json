@@ -1,0 +1,18 @@
+{
+  "titulo": "Microsoft adelanta a 2027 su plan de cifrado poscuántico por el temor a que la IA rompa la criptografía actual",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-18T18:40",
+  "resumen": "Microsoft busca incorporar criptografía poscuántica en sus productos y servicios críticos para finales de 2027, dos años antes de su meta previa de 2029. Mark Russinovich explicó que la empresa quiere anticiparse a la posibilidad de que la inteligencia artificial vulnere el cifrado actual, aunque aclaró que ningún hallazgo ha demostrado que eso ya ocurra. La nube de Amazon fijó una meta similar para finales de marzo.",
+  "cuerpo": "",
+  "imagen_tema": "tech",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Bloomberg Línea",
+      "enlace": "https://bloomberglinea.com/negocios/microsoft-busca-proteger-sus-sistemas-del-avance-de-la-ia-con-cifrado-poscuantico-para-2027"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}
