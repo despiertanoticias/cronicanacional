@@ -1,6 +1,6 @@
 {
   "fecha": "Lunes 21 de diciembre de 2026",
-  "actualizado": "06:58 h",
+  "actualizado": "18:50 h",
   "dato": {
     "cifra": "3.88%",
     "texto": "fue la inflación anual de noviembre de 2026, su cuarto mes consecutivo al alza.",
@@ -11,24 +11,24 @@
   "indicadores": [
     {
       "nombre": "Dólar (cierre)",
-      "valor": "$20.14",
-      "detalle": "Viernes 18: peor cierre del peso desde abril de 2025 (Banxico); este lunes abre cerca de $20.01",
-      "tendencia": "sube",
-      "nota": "2026-12-18-el-peso-cae-0-97-y-cierra-en-20-14-por-dolar-su-peor-nivel-desde-abril"
+      "valor": "$19.93",
+      "detalle": "Lunes 21: el peso gana 1%, su mejor jornada desde el 4 de noviembre (Banxico)",
+      "tendencia": "baja",
+      "nota": "2026-12-21-el-peso-gana-1-y-cierra-en-19-93-por-dolar-su-mejor-jornada-desde-el-4"
     },
     {
       "nombre": "Petróleo WTI",
-      "valor": "81.25 USD",
-      "detalle": "Viernes 18: -0.32% (26 centavos) pese a los ataques a petroleros",
-      "tendencia": "baja",
-      "nota": "2026-12-18-el-petroleo-de-texas-cierra-en-81-25-dolares-baja-0-32-pese-a-los-ataq"
+      "valor": "82.51 USD",
+      "detalle": "Lunes 21, media mañana: +1.55% por ataques en Oriente Medio; Brent cerca de 90 USD",
+      "tendencia": "sube",
+      "nota": "2026-12-21-el-petroleo-de-texas-sube-1-55-y-llega-a-82-51-dolares-por-los-ataques"
     },
     {
       "nombre": "Bolsa (S&P/BMV IPC)",
-      "valor": "+2.40%",
-      "detalle": "Viernes 18: 69,837 puntos; +1.02% en la semana",
-      "tendencia": "sube",
-      "nota": "2026-12-18-la-bolsa-mexicana-sube-2-4-cierra-en-69-837-puntos-y-logra-su-primera"
+      "valor": "-0.27%",
+      "detalle": "Lunes 21: 69,650 puntos; +8.31% en el año",
+      "tendencia": "baja",
+      "nota": "2026-12-21-la-bolsa-mexicana-baja-0-27-y-cierra-en-69-650-puntos-tras-dos-sesione"
     },
     {
       "nombre": "Tasa objetivo Banxico",
