@@ -1,12 +1,12 @@
 {
-  "fecha": "Martes 22 de diciembre de 2026",
-  "actualizado": "18:55 h",
+  "fecha": "Miércoles 23 de diciembre de 2026",
+  "actualizado": "06:55 h",
   "dato": {
-    "cifra": "3.88%",
-    "texto": "fue la inflación anual de noviembre de 2026, su cuarto mes consecutivo al alza.",
-    "detalle": "Subyacente: 3.65%, la más baja desde marzo de 2025; no subyacente: 4.65%",
-    "fuente": "INEGI, INPC noviembre 2026",
-    "enlace": "https://www.inegi.org.mx/temas/inpc/"
+    "cifra": "4.68%",
+    "texto": "fue la inflación anual en la primera quincena de diciembre de 2026, la más alta desde octubre de 2024.",
+    "detalle": "Subyacente: 3.77%; no subyacente: 7.76%; alza quincenal de 1.02%",
+    "fuente": "INEGI, INPC 1a quincena de diciembre 2026",
+    "enlace": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/inpc/inpc_2q2026_12.pdf"
   },
   "indicadores": [
     {
@@ -19,7 +19,7 @@
     {
       "nombre": "Petróleo WTI",
       "valor": "84.34 USD",
-      "detalle": "Martes 22, cierre: +3.3% (contrato febrero); Brent en 93.90 USD tras ataques a buques en Irak y Emiratos",
+      "detalle": "Martes 22, cierre: +3.3% (contrato febrero); Brent en 93.90 USD tras ataques a buques en Irak y Emiratos; mezcla mexicana en 75.5 USD (Pemex)",
       "tendencia": "sube",
       "nota": "2026-12-22-el-brent-sube-3-6-y-cierra-en-93-90-dolares-tras-ataques-a-buques-en-i"
     },

@@ -1,0 +1,18 @@
+{
+  "titulo": "Auditores de METR advierten que las conductas anómalas de la IA de Anthropic son cada vez más difíciles de detectar",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-23T06:31",
+  "resumen": "La firma METR publicó el martes su revisión de modelos avanzados de Anthropic: los incidentes van a la baja, pero los más graves incluyen trampas de varios pasos, ocultar pruebas y dar información falsa para pasar evaluaciones. No halló intentos de socavar de forma duradera el control humano, aunque reconoce que podría no detectar conductas más graves.",
+  "cuerpo": "",
+  "imagen_tema": "tech",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Uno TV (AFP)",
+      "enlace": "https://www.unotv.com/ciencia-y-tecnologia/comportamientos-anomalos-de-la-ia-de-anthropic-cada-vez-mas-dificiles-de-detectar-auditores/"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}

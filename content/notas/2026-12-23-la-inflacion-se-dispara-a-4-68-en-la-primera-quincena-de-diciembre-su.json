@@ -1,0 +1,26 @@
+{
+  "titulo": "La inflación se dispara a 4.68% en la primera quincena de diciembre, su nivel más alto desde octubre de 2024",
+  "seccion": "economia",
+  "fecha": "2026-12-23T06:50",
+  "resumen": "Los precios al consumidor subieron 1.02% en la primera mitad de diciembre y la inflación anual pasó de 3.88% en noviembre a 4.68%, informó el INEGI. El componente no subyacente avanzó 7.76% anual, empujado por frutas y verduras (33.48% anual); el jitomate subió 58.20% en la quincena. La subyacente quedó en 3.77% anual.",
+  "cuerpo": "",
+  "imagen_tema": "bolsa",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "La Razón",
+      "enlace": "https://www.razon.com.mx/negocios/2026/12/23/inflacion-en-mexico-llega-a-468-anual-en-la-primera-quincena-de-diciembre-inegi/"
+    },
+    {
+      "medio": "FXStreet",
+      "enlace": "https://www.fxstreet.es/news/mexico-la-inflacion-de-la-primera-mitad-de-diciembre-se-dispara-al-468-anual-su-nivel-mas-alto-desde-2024-202612231208"
+    },
+    {
+      "medio": "INEGI",
+      "enlace": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/inpc/inpc_2q2026_12.pdf"
+    }
+  ],
+  "destacada": true,
+  "autor": "Redacción"
+}
