@@ -1,6 +1,6 @@
 {
   "fecha": "Martes 22 de diciembre de 2026",
-  "actualizado": "07:00 h",
+  "actualizado": "18:55 h",
   "dato": {
     "cifra": "3.88%",
     "texto": "fue la inflación anual de noviembre de 2026, su cuarto mes consecutivo al alza.",
@@ -11,24 +11,24 @@
   "indicadores": [
     {
       "nombre": "Dólar (cierre)",
-      "valor": "$19.93",
-      "detalle": "Lunes 21: el peso gana 1%, su mejor jornada desde el 4 de noviembre (Banxico)",
-      "tendencia": "baja",
-      "nota": "2026-12-21-el-peso-gana-1-y-cierra-en-19-93-por-dolar-su-mejor-jornada-desde-el-4"
+      "valor": "$19.95",
+      "detalle": "Martes 22: prácticamente sin cambio frente a la víspera (Dow Jones)",
+      "tendencia": "igual",
+      "nota": "2026-12-22-el-peso-cierra-en-19-95-por-dolar-practicamente-sin-cambios-antes-de-navi"
     },
     {
       "nombre": "Petróleo WTI",
-      "valor": "81.67 USD",
-      "detalle": "Lunes 21, cierre: +1.2% (contrato febrero); Brent en 90.61 USD tras ataque a un petrolero frente a Omán",
+      "valor": "84.34 USD",
+      "detalle": "Martes 22, cierre: +3.3% (contrato febrero); Brent en 93.90 USD tras ataques a buques en Irak y Emiratos",
       "tendencia": "sube",
-      "nota": "2026-12-22-el-petroleo-cierra-al-alza-brent-en-90-61-dolares-y-wti-en-81-67-tras"
+      "nota": "2026-12-22-el-brent-sube-3-6-y-cierra-en-93-90-dolares-tras-ataques-a-buques-en-i"
     },
     {
       "nombre": "Bolsa (S&P/BMV IPC)",
-      "valor": "-0.27%",
-      "detalle": "Lunes 21: 69,650 puntos; +8.31% en el año",
-      "tendencia": "baja",
-      "nota": "2026-12-21-la-bolsa-mexicana-baja-0-27-y-cierra-en-69-650-puntos-tras-dos-sesione"
+      "valor": "+1.47%",
+      "detalle": "Martes 22: 70,671.15 puntos, a contracorriente de Wall Street (EFE)",
+      "tendencia": "sube",
+      "nota": "2026-12-22-la-bolsa-mexicana-sube-1-47-y-cierra-en-70-671-puntos-a-contracorrient"
     },
     {
       "nombre": "Tasa objetivo Banxico",
