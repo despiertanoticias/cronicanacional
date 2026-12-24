@@ -1,6 +1,6 @@
 {
-  "fecha": "Miércoles 23 de diciembre de 2026",
-  "actualizado": "18:55 h",
+  "fecha": "Jueves 24 de diciembre de 2026",
+  "actualizado": "06:59 h",
   "dato": {
     "cifra": "4.68%",
     "texto": "fue la inflación anual en la primera quincena de diciembre de 2026, la más alta desde octubre de 2024.",
@@ -18,17 +18,17 @@
     },
     {
       "nombre": "Petróleo WTI",
-      "valor": "84.34 USD",
-      "detalle": "Martes 22, cierre: +3.3% (contrato febrero); Brent en 93.90 USD tras ataques a buques en Irak y Emiratos; mezcla mexicana en 75.5 USD (Pemex)",
+      "valor": "84.50 USD",
+      "detalle": "Miércoles 23: +3.5%; Brent en 91.45 USD (+3.2%), quinta sesión al alza por los petroleros incendiados en Ormuz (Investing)",
       "tendencia": "sube",
-      "nota": "2026-12-22-el-brent-sube-3-6-y-cierra-en-93-90-dolares-tras-ataques-a-buques-en-i"
+      "nota": "2026-12-24-el-brent-sube-3-2-a-91-45-dolares-por-los-petroleros-incendiados-en-or"
     },
     {
-      "nombre": "Bolsa (S&P/BMV IPC)",
-      "valor": "+1.47%",
-      "detalle": "Martes 22: 70,671.15 puntos, a contracorriente de Wall Street (EFE)",
+      "nombre": "Balanza comercial",
+      "valor": "+10,810 mdd",
+      "detalle": "Enero-noviembre: superávit frente al déficit de 2,258 mdd de 2025; noviembre, +1,258 mdd (INEGI)",
       "tendencia": "sube",
-      "nota": "2026-12-22-la-bolsa-mexicana-sube-1-47-y-cierra-en-70-671-puntos-a-contracorrient"
+      "nota": "2026-12-24-mexico-acumula-un-superavit-comercial-de-10-810-millones-de-dolares-de"
     },
     {
       "nombre": "Actividad económica (IGAE)",
