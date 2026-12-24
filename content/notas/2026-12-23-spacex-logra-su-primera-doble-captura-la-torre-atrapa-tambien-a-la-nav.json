@@ -1,0 +1,22 @@
+{
+  "titulo": "SpaceX logra su primera doble captura: la torre atrapa también a la nave Starship en el vuelo 16",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-23T18:33",
+  "resumen": "Un día después de recuperar el propulsor Super Heavy, los brazos de la torre de Starbase, en el sur de Texas, atraparon el martes 22 a la nave Starship tras más de 22 horas en el espacio. Es la primera vez que la empresa recupera ambas etapas de un mismo vuelo; la misión desplegó 24 satélites Starlink de nueva generación.",
+  "cuerpo": "",
+  "imagen_tema": "texas",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Fox Weather",
+      "enlace": "https://www.foxweather.com/earth-space/spacex-makes-history-first-ever-double-catch-starship-super-heavy-booster"
+    },
+    {
+      "medio": "ABC News",
+      "enlace": "https://abcnews.com/US/spacex-completes-historic-double-catch/story?id=139128890"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}
