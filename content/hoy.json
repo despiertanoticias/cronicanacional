@@ -1,6 +1,6 @@
 {
   "fecha": "Jueves 24 de diciembre de 2026",
-  "actualizado": "06:59 h",
+  "actualizado": "18:40 h",
   "dato": {
     "cifra": "4.68%",
     "texto": "fue la inflación anual en la primera quincena de diciembre de 2026, la más alta desde octubre de 2024.",
@@ -11,17 +11,17 @@
   "indicadores": [
     {
       "nombre": "Dólar (cierre)",
-      "valor": "$19.88",
-      "detalle": "Miércoles 23: el peso gana 0.43% frente a los 19.96 de la víspera (Dow Jones)",
+      "valor": "$19.84",
+      "detalle": "Jueves 24: el peso gana 0.37% frente a los 19.91 previos y suma tres sesiones al alza (Banxico)",
       "tendencia": "baja",
-      "nota": "2026-12-23-el-peso-gana-0-43-y-cierra-en-19-88-por-dolar-en-la-vispera-de-nochebu"
+      "nota": "2026-12-24-el-peso-cierra-nochebuena-en-19-84-por-dolar-gana-0-37-y-liga-tres-ses"
     },
     {
-      "nombre": "Petróleo WTI",
-      "valor": "84.50 USD",
-      "detalle": "Miércoles 23: +3.5%; Brent en 91.45 USD (+3.2%), quinta sesión al alza por los petroleros incendiados en Ormuz (Investing)",
+      "nombre": "Petróleo Brent",
+      "valor": "90.80 USD",
+      "detalle": "Jueves 24: +0.17%; WTI en 80.93 USD (-0.44%); el Brent acumula cerca de 48% en 2026",
       "tendencia": "sube",
-      "nota": "2026-12-24-el-brent-sube-3-2-a-91-45-dolares-por-los-petroleros-incendiados-en-or"
+      "nota": "2026-12-24-el-brent-cierra-en-90-80-dolares-y-se-encamina-a-terminar-2026-con-un"
     },
     {
       "nombre": "Balanza comercial",
