@@ -1,0 +1,18 @@
+{
+  "titulo": "Apple corrige una falla de AirDrop que permitía a un extraño enviar y abrir un PDF en un iPhone sin aviso",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-25T18:32",
+  "resumen": "El error, registrado como CVE-2026-114015, estaba en la verificación de certificados de la biblioteca BoringSSL y permitía a un atacante cercano hacerse pasar por un contacto del dueño del iPhone, incluso con AirDrop en modo \"Solo contactos\". Apple lo corrigió en iOS 27.3.1, publicado el 21 de diciembre, y en versiones anteriores de iOS y iPadOS. Lo descubrió la firma Calif con el investigador Stefan Esser; Apple también cita reportes de OpenAI y Anthropic.",
+  "cuerpo": "",
+  "imagen_tema": "tech",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Infobae",
+      "enlace": "https://www.infobae.com/tecno/2026/12/25/apple-corrigio-una-falla-de-airdrop-que-permitia-a-un-desconocido-enviar-archivos-a-un-iphone-sin-aviso/"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}
