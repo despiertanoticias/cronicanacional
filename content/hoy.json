@@ -1,6 +1,6 @@
 {
-  "fecha": "Viernes 25 de diciembre de 2026",
-  "actualizado": "18:50 h",
+  "fecha": "Sábado 26 de diciembre de 2026",
+  "actualizado": "06:50 h",
   "dato": {
     "cifra": "4.68%",
     "texto": "fue la inflación anual en la primera quincena de diciembre de 2026, la más alta desde octubre de 2024.",
@@ -12,9 +12,9 @@
     {
       "nombre": "Dólar (cierre)",
       "valor": "$19.84",
-      "detalle": "Jueves 24: el peso gana 0.37% frente a los 19.91 previos y suma tres sesiones al alza (Banxico)",
-      "tendencia": "baja",
-      "nota": "2026-12-24-el-peso-cierra-nochebuena-en-19-84-por-dolar-gana-0-37-y-liga-tres-ses"
+      "detalle": "Viernes 25 (Navidad): -0.02% frente a 19.85; el dólar pierde 1.37% en la semana (Dow Jones)",
+      "tendencia": "igual",
+      "nota": "2026-12-26-el-peso-se-mantiene-en-19-84-por-dolar-en-navidad-y-acumula-una-gananc"
     },
     {
       "nombre": "Petróleo Brent",
@@ -31,11 +31,11 @@
       "nota": "2026-12-24-mexico-acumula-un-superavit-comercial-de-10-810-millones-de-dolares-de"
     },
     {
-      "nombre": "Actividad económica (IGAE)",
-      "valor": "+0.5%",
-      "detalle": "Octubre, mensual: recupera la caída de septiembre; +3.1% anual desestacionalizado (INEGI)",
+      "nombre": "S&P/BMV IPC",
+      "valor": "70,820.65",
+      "detalle": "Jueves 24: +0.07%; Liverpool lidera con +1.99%; Dow Jones +0.86%",
       "tendencia": "sube",
-      "nota": "2026-12-23-la-economia-crece-0-5-en-octubre-y-recupera-la-caida-de-septiembre-seg"
+      "nota": "2026-12-26-la-bolsa-mexicana-cierra-nochebuena-en-70-820-puntos-con-un-alza-de-0"
     }
   ]
 }
